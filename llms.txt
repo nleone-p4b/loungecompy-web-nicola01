@@ -1,6 +1,6 @@
 # LoungeCompy
 
-> Comparatore di lounge aeroportuali per chi vola dall'Italia e dall'Europa. Per ogni lounge: prezzo d'ingresso, orari, posizione, programmi accettati e l'esito d'accesso con carte, conti e circuiti (entri gratis, entri pagando, non entri). 160 lounge in 37 aeroporti. Dati aggiornati al 25/11/2026.
+> Comparatore di lounge aeroportuali per chi vola dall'Italia e dall'Europa. Per ogni lounge: prezzo d'ingresso, orari, posizione, programmi accettati e l'esito d'accesso con carte, conti e circuiti (entri gratis, entri pagando, non entri). 160 lounge in 37 aeroporti. Dati aggiornati al 30/11/2026.
 
 Ogni prezzo e regola d'accesso riporta fonte e data di verifica. I dati non verificati sono indicati come tali e non vengono stimati. I prezzi sono nella valuta della fonte.
 
