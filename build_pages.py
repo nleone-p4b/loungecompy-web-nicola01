@@ -26,7 +26,7 @@ h2{{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--mut
 .ok{{color:var(--free)}}.no{{color:var(--no)}}.unk{{color:var(--muted)}}.src{{font-size:12.5px;color:var(--muted);margin-top:24px;line-height:1.5}}.list a{{display:block;padding:12px 0;border-bottom:1px solid var(--line);text-decoration:none;color:inherit}}.list a b{{font-weight:400;display:block}}.list a span{{font-size:13px;color:var(--muted)}}
 .foot{{margin-top:40px;font-size:12px;color:#A9B0BC}}.foot a{{color:var(--muted)}}</style>
 <script type="application/ld+json">{ld}</script></head><body><div class="wrap"><div class="wm"><a href="/">Lounge<i>Compy</i></a></div>'''
-FOOT = '''<div class="foot">Dati aggiornati al {upd}. I prezzi e le regole di accesso cambiano spesso: verifica sempre con la lounge. · <a href="/privacy.html">Privacy</a> · <a href="/termini.html">Termini</a></div></div></body></html>'''
+FOOT = '''<div class="foot"><p lang="en" style="margin-bottom:14px"><b>The Travel Letter</b><br>One lounge question answered properly, every Thursday: guests, passes, terminals, hours.<br><a href="https://thetravelletter.substack.com/subscribe?utm_source=loungecompy&amp;utm_medium=site_block&amp;utm_campaign=travel_2027q1" target="_blank" rel="noopener">Subscribe</a></p>Dati aggiornati al {upd}. I prezzi e le regole di accesso cambiano spesso: verifica sempre con la lounge. · <a href="/privacy.html">Privacy</a> · <a href="/termini.html">Termini</a></div></div></body></html>'''
 
 def acc_cls(v):
     v = v or ''
